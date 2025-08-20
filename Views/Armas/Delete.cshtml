@@ -1,0 +1,46 @@
+﻿@model PD3Object.Models.Arma
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1>Eliminación del Arma</h1>
+<h3>¿Estás seguro que quieres eliminar esta Arma (@Model.NombreArma)?</h3>
+<hr />
+<div>
+    <dl class="row">
+        <dt class = "col-sm-2">ID del Arma:</dt>
+        <dd class = "col-sm-10">#@Model.IdArma</dd>
+        <dt class = "col-sm-2">Nivel Máximo del Arma:</dt>
+        <dd class = "col-sm-10">@Model.MaxLevel</dd>
+        <dt class = "col-sm-2">Precio del Arma:</dt>
+        <dd class = "col-sm-10">$@Model.Precio</dd>
+        <dt class = "col-sm-2">Nombre del Arma:</dt>
+        <dd class = "col-sm-10">@Model.NombreArma</dd>
+        <dt class = "col-sm-2">Tipo de Arma:</dt>
+        <dd class = "col-sm-10">@Model.IdTipoArmaNavigation.NombreTipoArma</dd>
+        <dt class = "col-sm-2">Daño Máximo del Arma:</dt>
+        <dd class = "col-sm-10">@Model.DamageMax</dd>
+        <dt class = "col-sm-2">Daño Mínimo del Arma:</dt>
+        <dd class = "col-sm-10">@Model.DamageMin</dd>
+        <dt class = "col-sm-2">Ratio de Disparo del Arma:</dt>
+        <dd class = "col-sm-10">@Model.DisparoRatio (RPM)</dd>
+        <dt class = "col-sm-2">Balas en la Recamara del Arma:</dt>
+        <dd class = "col-sm-10">@Model.Recamara</dd>
+        <dt class = "col-sm-2">Munición Máxima del Arma:</dt>
+        <dd class = "col-sm-10">@Model.MaxAmmo</dd>
+        <dt class = "col-sm-2">Tipo de Disparo del Arma:</dt>
+        <dd class = "col-sm-10">@Model.IdTipoDisparoNavigation.NombreTipoDisparo</dd>
+        <dt class = "col-sm-2">Slot del Inventario del Arma:</dt>
+        <dd class = "col-sm-10">@Model.IdInvSlotNavigation.InvSlotName</dd>
+        <dt class = "col-sm-2">Disponibilidad:</dt>
+        <dd class = "col-sm-10">@Model.Availability</dd>
+        <dt class = "col-sm-2">Fecha de Agregado del Arma:</dt>
+        <dd class = "col-sm-10">@Model.FechaAdded</dd>
+    </dl>
+    <hr />
+    <form asp-action="Delete">
+        <button type="submit" class="btn btn-danger">Eliminar el Arma</button> |
+        <a type="button" class="btn btn-warning" asp-action="Index">Volver a la tabla</a>
+    </form>
+</div>

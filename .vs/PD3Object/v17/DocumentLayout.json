@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|c:\\users\\rinri\\source\\repos\\pd3object\\controllers\\armascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|solutionrelative:controllers\\armascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|c:\\users\\rinri\\source\\repos\\pd3object\\views\\armas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|solutionrelative:views\\armas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|c:\\users\\rinri\\source\\repos\\pd3object\\models\\arma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|solutionrelative:models\\arma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|c:\\users\\rinri\\source\\repos\\pd3object\\views\\armas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|solutionrelative:views\\armas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|c:\\users\\rinri\\source\\repos\\pd3object\\views\\armas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42699CB-000D-4F1C-A21F-05541B47229B}|PD3Object.csproj|solutionrelative:views\\armas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Arma.cs",
+              "DocumentMoniker": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Models\\Arma.cs",
+              "RelativeDocumentMoniker": "Models\\Arma.cs",
+              "ToolTip": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Models\\Arma.cs",
+              "RelativeToolTip": "Models\\Arma.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:51:01.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Armas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Armas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T04:32:43.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Armas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Armas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T06:11:14.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Armas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Views\\Armas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Armas\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T06:07:10.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArmasController.cs",
+              "DocumentMoniker": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Controllers\\ArmasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArmasController.cs",
+              "ToolTip": "C:\\Users\\RinRi\\source\\repos\\PD3Object\\Controllers\\ArmasController.cs",
+              "RelativeToolTip": "Controllers\\ArmasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T06:18:07.94Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

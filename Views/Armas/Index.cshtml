@@ -1,0 +1,59 @@
+﻿@model IEnumerable<PD3Object.Models.Arma>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<h1>Todas las Armas</h1>
+
+<p>
+    <a type="button" class="btn btn-warning" asp-action="Create"><i class="fa fa-plus" style="color:black"></i> Crear un arma</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Precio</th>
+            <th>Max Lvl</th>
+            <th>Arma</th>
+            <th>Tipo de Arma</th>
+            <th>Daño Máximo</th>
+            <th>Daño Mínimo</th>
+            <th>Ratio de Disparo</th>
+            <th>Balas en la Recamara</th>
+            <th>Munición Máxima</th>
+            <th>Tipo de Disparo</th>
+            <th>Slot</th>
+            <th>Disponibilidad</th>
+            <th>Añadido el</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var A in Model) {
+        <tr>
+            <td>@A.IdArma</td>
+            <td>$@A.Precio</td>
+            <td>@A.MaxLevel</td>
+            <td>@A.NombreArma</td>
+            <td>@A.IdTipoArmaNavigation.NombreTipoArma</td>
+            <td>@A.DamageMax</td>
+            <td>@A.DamageMin</td>
+            <td>@A.DisparoRatio (RPM)</td>
+            <td>@A.Recamara</td>
+            <td>@A.MaxAmmo</td>
+            <td>@A.IdTipoDisparoNavigation.NombreTipoDisparo</td>
+            <td>@A.IdInvSlotNavigation.InvSlotName</td>
+            <td>@A.Availability</td>
+            <td>@A.FechaAdded</td>
+            <td>
+                    <a asp-action="Details" asp-route-id="@A.IdArma"><i class="fa fa-eye" style="font-size:19px;color:blue"></i></a> |
+                    <a asp-action="Edit" asp-route-id="@A.IdArma"><i class="fa fa-edit" style="font-size:19px;color:green"></i></a> |
+                    <a asp-action="Delete" asp-route-id="@A.IdArma"><i class="fa fa-trash" style="font-size:19px;color:red"></i></a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

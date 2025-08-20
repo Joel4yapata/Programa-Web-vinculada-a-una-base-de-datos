@@ -1,0 +1,202 @@
+﻿@model PD3Object.Models.Arma
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Creación de una Arma nueva</h1>
+<h3>Ingrese los datos solicitados</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label for="addPrecio" class="control-label">Precio a comprar del Arma</label>
+                <input type="number" name="addPrecio" id="addPrecio" class="form-control"/>
+                <span asp-validation-for="Precio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addIdTipoArma" class="control-label">Tipo de Arma</label>
+                <select name="addIdTipoArma" id="addIdTipoArma" class="form-control">
+                    <option value="">Seleccionar tipo de arma</option>
+                    @foreach (var tipoArmasSelec in ViewBag.TipoArmasSelec)
+                    {
+                        <option value="@tipoArmasSelec.idtipoArmas">@tipoArmasSelec.tipoArmastext</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="addNombreArma" class="control-label">Nombre del Arma</label>
+                <input type="text" name="addNombreArma" id="addNombreArma" class="form-control"/>
+                <span validation-for="addNombreArma" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addDamageMax" class="control-label">Daño Máximo del Arma</label>
+                <input type="number" step="0.01" name="addDamageMax" id="addDamageMax" class="form-control"/>
+                <span asp-validation-for="DamageMax" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addDamageMin" class="control-label">Daño Mínimo del Arma</label>
+                <input type="number" step="0.01" name="addDamageMin" id="addDamageMin" class="form-control"/>
+                <span asp-validation-for="DamageMin" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addDisparoRatio" class="control-label">Ratio de Disparo del Arma</label>
+                <input type="number" name="addDisparoRatio" id="addDisparoRatio" class="form-control"/>
+                <span asp-validation-for="DisparoRatio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addRecamara" class="control-label">Balas en la Recámara del Arma</label>
+                <input type="number" name="addRecamara" id="addRecamara" class="form-control"/>
+                <span asp-validation-for="Recamara" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addMaxAmmo" class="control-label">Munición Máxima que puedes llevar con el Arma equipada (balance)</label>
+                <input type="number" name="addMaxAmmo" id="addMaxAmmo" class="form-control"/>
+                <span asp-validation-for="MaxAmmo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addIdTipoDisparo" class="control-label">Tipo de Disparo del Arma</label>
+                <select name="addIdTipoDisparo" id="addIdTipoDisparo" class="form-control">
+                    <option value="">Seleccionar tipo de disparo</option>
+                    @foreach (var tipoDisparosSelec in ViewBag.TipoDisparosSelec)
+                    {
+                        <option value="@tipoDisparosSelec.idtipoDisparos">@tipoDisparosSelec.tipoDisparostext</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="addIdInvSlot" class="control-label">Slot del Inventario</label>
+                <select name="addIdInvSlot" id="addIdInvSlot" class="form-control">
+                    <option value="">Seleccionar el Slot de inventario</option>
+                    @foreach (var slotInventariosSelec in ViewBag.SlotInventariosSelec)
+                    {
+                        <option value="@slotInventariosSelec.idslotInventarios">@slotInventariosSelec.slotInventariostext</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="addAvailability" class="control-label">Disponibilidad</label>
+                <select name="addAvailability" id="addAvailability" class="form-control">
+                    <option value="">Seleccione una opción</option>
+                    <option value="DLC">En el juego base</option>
+                    <option value="DLCLESS">Requiere un DLC</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="addFechaAdded" class="control-label">Fecha de Agregado</label>
+                <input type="date" name="addFechaAdded" id="addFechaAdded" class="form-control"/>
+                <span asp-validation-for="FechaAdded" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label for="addMaxLevel" class="control-label">Nivel Máximo del Arma</label>
+                <input type="number" name="addMaxLevel" id="addMaxLevel" class="form-control"/>
+                <span asp-validation-for="MaxLevel" class="text-danger"></span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <button type="submit" class="btn btn-success">Crear nueva Arma</button> |
+                <a type="button" class="btn btn-warning" asp-action="Index">Volver a la tabla</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+            @* Borrar?
+
+                <div class="form-group">
+                <label asp-for="Precio" class="control-label"></label>
+                <input asp-for="Precio" type="number" class="form-control" />
+                <span asp-validation-for="Precio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdTipoArma" class="control-label"></label>
+                <select asp-for="IdTipoArma" class ="form-control">
+                    <option value="">Seleccionar tipo de arma</option>
+                    @foreach (var tipoArmasSelec in ViewBag.TipoArmasSelec)
+                    {
+                        <option value="@tipoArmasSelec.idtipoArmas">@tipoArmasSelec.tipoArmastext</option>
+                    }
+                    </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="NombreArma" class="control-label"></label>
+                <input asp-for="NombreArma" type="text" class="form-control" />
+                <span asp-validation-for="NombreArma" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DamageMax" class="control-label"></label>
+                <input asp-for="DamageMax" type="number" class="form-control" />
+                <span asp-validation-for="DamageMax" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DamageMin" class="control-label"></label>
+                <input asp-for="DamageMin" type="number" class="form-control" />
+                <span asp-validation-for="DamageMin" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DisparoRatio" class="control-label"></label>
+                <input asp-for="DisparoRatio" type="number" class="form-control" />
+                <span asp-validation-for="DisparoRatio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Recamara" class="control-label"></label>
+                <input asp-for="Recamara" type="number" class="form-control" />
+                <span asp-validation-for="Recamara" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MaxAmmo" class="control-label"></label>
+                <input asp-for="MaxAmmo" type="number" class="form-control" />
+                <span asp-validation-for="MaxAmmo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdTipoDisparo" class="control-label"></label>
+                <select asp-for="IdTipoDisparo" class ="form-control">
+                    <option value="">Seleccionar tipo de disparo</option>
+                    @foreach (var tipoDisparosSelec in ViewBag.TipoDisparosSelec)
+                    {
+                        <option value="@tipoDisparosSelec.idtipoDisparos">@tipoDisparosSelec.tipoDisparostext</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdInvSlot" class="control-label"></label>
+                <select asp-for="IdInvSlot" class ="form-control">
+                    <option value="">Seleccionar el Slot de inventario</option>
+                    @foreach (var slotInventariosSelec in ViewBag.SlotInventariosSelec)
+                    {
+                        <option value="@slotInventariosSelec.idslotInventarios">@slotInventariosSelec.slotInventariostext</option>
+                    }
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Availability" class="control-label"></label>
+                <select asp-for="Availability" class="form-control">
+                    <option value="">Seleccione una opción</option>
+                    <option value="DLC">En el juego base</option>
+                    <option value="DLCLESS">Requiere un DLC</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="FechaAdded" class="control-label"></label>
+                <input asp-for="FechaAdded" type="date" class="form-control" />
+                <span asp-validation-for="FechaAdded" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MaxLevel" class="control-label"></label>
+                <input asp-for="MaxLevel" type="number" class="form-control" />
+                <span asp-validation-for="MaxLevel" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Crear" class="btn btn-warning" />
+            </div> 
+        </form>
+    </div>
+</div>
+*@
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

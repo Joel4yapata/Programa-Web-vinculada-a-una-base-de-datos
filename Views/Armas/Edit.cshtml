@@ -1,0 +1,94 @@
+﻿@model PD3Object.Models.Arma
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Arma</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="IdArma" />
+            <div class="form-group">
+                <label asp-for="Precio" class="control-label"></label>
+                <input asp-for="Precio" class="form-control" />
+                <span asp-validation-for="Precio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdTipoArma" class="control-label"></label>
+                <select asp-for="IdTipoArma" class="form-control" asp-items="ViewBag.IdTipoArma"></select>
+                <span asp-validation-for="IdTipoArma" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NombreArma" class="control-label"></label>
+                <input asp-for="NombreArma" class="form-control" />
+                <span asp-validation-for="NombreArma" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DamageMax" class="control-label"></label>
+                <input asp-for="DamageMax" class="form-control" />
+                <span asp-validation-for="DamageMax" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DamageMin" class="control-label"></label>
+                <input asp-for="DamageMin" class="form-control" />
+                <span asp-validation-for="DamageMin" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DisparoRatio" class="control-label"></label>
+                <input asp-for="DisparoRatio" class="form-control" />
+                <span asp-validation-for="DisparoRatio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Recamara" class="control-label"></label>
+                <input asp-for="Recamara" class="form-control" />
+                <span asp-validation-for="Recamara" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MaxAmmo" class="control-label"></label>
+                <input asp-for="MaxAmmo" class="form-control" />
+                <span asp-validation-for="MaxAmmo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdTipoDisparo" class="control-label"></label>
+                <select asp-for="IdTipoDisparo" class="form-control" asp-items="ViewBag.IdTipoDisparo"></select>
+                <span asp-validation-for="IdTipoDisparo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdInvSlot" class="control-label"></label>
+                <select asp-for="IdInvSlot" class="form-control" asp-items="ViewBag.IdInvSlot"></select>
+                <span asp-validation-for="IdInvSlot" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Availability" class="control-label"></label>
+                <input asp-for="Availability" class="form-control" />
+                <span asp-validation-for="Availability" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FechaAdded" class="control-label"></label>
+                <input asp-for="FechaAdded" class="form-control" />
+                <span asp-validation-for="FechaAdded" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MaxLevel" class="control-label"></label>
+                <input asp-for="MaxLevel" class="form-control" />
+                <span asp-validation-for="MaxLevel" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
